@@ -1,0 +1,393 @@
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+    position: relative;
+    z-index: 30;
+    height: 100px;
+    border-bottom: 1px gray solid;
+    display:flex;
+    justify-content: space-between;
+    background-color: white;
+    
+}
+* {
+    box-sizing: border-box;
+}
+.overlay {
+    position: fixed;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: grey;
+    opacity: 0;
+    transition: 0.3s;
+    visibility: hidden;
+    z-index: 10;
+}
+.overlay.active {
+    visibility: visible;
+    opacity: 0.5;
+}
+.header-left {
+    align-items: center;
+    display: flex;
+    gap:30px;
+    height: 100%;
+    margin-left: 30px;
+
+
+}
+.left {
+   height: 80px;   width: 80px;
+   
+}
+.left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+  
+.text  {
+    color:black;
+    text-decoration:none;
+    font-weight: bold;
+    font-size: small;
+}   
+
+
+.text :hover {
+    color:green;
+}
+.header-right {
+    align-items: center;
+    display: flex;
+    gap:50px;
+    height: 100%;
+    
+}
+.right {
+   height: 30px;
+    width: 30px; 
+    display: block;
+}
+.five {
+    display: none;
+}
+
+.right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.header-highright {
+   display: flex;
+   height: 100%;
+
+}
+
+.menu {
+  
+   width: 120px;
+   height: 100%;
+   border-left: 1px grey solid; 
+    
+}
+.click.active {
+    transform: translateY(0px);
+    pointer-events: auto;
+    visibility: visible;
+    opacity: 1;
+    
+   
+    
+
+}
+.click {
+    position:absolute;
+    top:100px;
+    display: flex;
+    align-items: flex-start;
+    height: 40vh;
+    width: 100%;
+    gap: 30px;
+    background-color: white;
+    transform: translateY(-50px);
+    pointer-events: none;
+    transition: 0.3s;
+    visibility: hidden;
+    opacity: 0;
+    z-index: 20;
+}
+
+
+.click-menu {
+    flex:1;
+    height: auto;
+    padding-top:100px;
+    
+}
+.user-menu {
+    position: relative;
+    
+}
+
+.user {
+    position: absolute;
+    top: 100%;   
+    left: 0;  
+    
+    visibility: hidden;
+    height: auto;
+    width: 150px;
+    background-color: white;
+    border: 2px grey solid;
+    border-radius: 10px;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 10;
+}
+.user.active {
+    visibility: visible;
+}
+.user a {
+    text-decoration:none;
+    display: block;
+    margin: 10px 0 10px 0;
+    color: black;
+    
+}
+.user-menu:hover .user{
+    visibility: visible;
+    opacity: 1;
+
+}
+
+
+ 
+.click-menu a { 
+  display: block;
+  border-radius: 50%;
+    overflow: hidden;
+  height: 200px;
+  border: 2px grey solid;
+
+}
+.click-menu p {
+    text-align: center;
+}
+.search {
+    position: absolute;
+    top:100px;
+    width: 100%;
+    height: 60vh;
+    background-color: white;
+    display: flex;
+    
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 20;
+    
+
+}
+.search.active {
+  opacity: 1;
+  visibility: visible;
+}
+.search-menu {
+  position: relative;
+  width: 50%;
+  height:50px;
+  transition: 0.2s;
+  margin-top: 50px;
+  display: block;
+  margin-bottom: 0;
+  
+  
+}
+.search-box {
+  display:block;
+  width: 100%;
+  height: 50px;
+  outline:none;
+  padding-left:10px;
+  border: 2px black solid;
+}
+.suggest {
+
+ position: absolute;
+ top:100%;
+ width: 100%;
+ height: auto;
+ border: 2px grey solid;
+ background-color: white;
+ margin: 0;
+ padding-top:10px;
+ padding-left:0;
+ 
+   
+}
+.suggest li {
+    margin-bottom: 5px;
+    cursor: pointer;
+    list-style: none;
+}
+
+
+
+
+main {
+    
+    display: flex;
+    gap:10px;
+    
+}
+
+.main-left {
+    
+    display: flex;
+    flex:1;
+
+}
+.mainimage-left {
+    flex:1;
+    
+
+}
+
+.mainimage-left img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.main-right {
+    
+   display: flex;
+   flex:1;  
+   flex-direction: column;
+   gap:10px
+   
+}
+.top {
+   flex:1;   
+}
+.bottom {
+    flex:1;
+}
+
+.top img {
+  width:100%;
+  height:100%;
+  object-fit: cover;    
+}
+.bottom img {
+  width:100%;
+  height:100%;
+  object-fit: cover;    
+}
+main a {
+   transition: 0.3s; 
+}
+main a:hover {
+  opacity: 0.7;
+  transform: scale(1.05);
+  
+}
+
+a img {
+    display: block;
+}
+section {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+}
+.section-top {
+    display: flex;
+    flex:2;
+  height: 15vh;
+  display: flex;
+  
+}
+.section-top {
+    display: flex;
+    flex:1;
+    align-items: center;
+    justify-content: center;
+    
+}
+.section-top h2 {
+    font-weight: bold;
+
+}
+.section-normal {
+    min-width: 0;
+    display: flex;
+    flex:5;
+    justify-content: center;
+    
+    gap:20px;
+    
+}
+.section-normal a {
+   
+   flex:1;
+   height: auto;
+   border-radius: 20px; 
+   border:2px grey solid;
+}
+footer {
+    position: relative;
+    
+}
+.scroll {
+    
+    width:100%;
+    height: auto;
+    display: flex;
+    gap:20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    
+    
+}
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+    
+
+
+.item {
+    width: 200px;
+    height: 300px;
+    border: 2px grey solid;
+    border-radius: 20px;
+    flex-shrink: 0;
+    
+
+}
+.leftbtn,
+.rightbtn {
+    position: absolute;
+    top:50%;
+    margin: 0;
+    
+    
+    
+
+}
+
+.leftbtn {
+    right:10px;
+}
+.rightbtn {
+    left:10px;
+}
